@@ -2,6 +2,8 @@
 .home .identity { width: clamp(222px, 27.7vw, 319px); max-width: 100%; font-size: clamp(50px, 6.3vw, 73px); transform: translateY(-24px); }
 .home .wordmark { margin: 0; font-size: 1em; }
 .home .tagline { font-size: .295em; }
+.home .home-link { position: absolute; top: 100%; left: 0; right: 0; margin: 1.1em 0 0; font: 400 .295em/1 "Space Mono", monospace; text-align: center; }
+.home .home-link a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; }
 @media (max-width: 600px) { .home { padding-inline: 24px; } }
 
 /* These palettes apply only to the minimal homepage. */
