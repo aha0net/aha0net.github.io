@@ -37,8 +37,7 @@ a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; border-r
 .print img { width: 100%; }
 .print .cap { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 30px; }
 .hero .print { width: 300px; margin: 10px auto 0; transform: rotate(3.5deg); }
-.sec { font-size: 44px; text-align: center; margin: 84px 0 6px; }
-.lead { text-align: center; color: var(--soft); font-size: 17px; margin: 0 0 46px; }
+.sec { font-size: 44px; text-align: center; margin: 84px 0 50px; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin: 0; padding: 0; list-style: none; }
 .three li:nth-child(1) .print { transform: rotate(-2.5deg); } .three li:nth-child(2) .print { transform: rotate(1.5deg); margin-top: 26px; } .three li:nth-child(3) .print { transform: rotate(-1deg); }
 .three h3 { font-family: "Caladea", Georgia, serif; font-weight: 400; font-size: 27px; line-height: 1.25; margin: 34px 0 8px; }
