@@ -27,42 +27,43 @@ a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; border-r
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 36px 0 30px; }
 .hero .tag { font-size: 76px; line-height: 1.02; margin: 26px 0 6px; } .hero .tag em { font-style: normal; color: var(--amber); }
 .hero .sub { font-family: "Caladea", Georgia, serif; font-style: italic; font-size: 34px; margin: 0 0 22px; }
-.hero .about { font-size: 19px; line-height: 1.6; color: var(--text); max-width: 30em; margin: 0 0 26px; }
-.get { display: flex; align-items: center; gap: 18px; position: relative; margin-bottom: 64px; }
-.get small { color: var(--soft); font-size: 14px; line-height: 1.4; }
-.get .note { position: absolute; left: 152px; top: 62px; font-size: 34px; transform: rotate(-7deg); white-space: nowrap; }
-.get svg { position: absolute; left: 62px; top: 54px; }
+.hero .about { font-size: 19px; line-height: 1.6; color: var(--text); max-width: 30em; margin: 0 0 18px; }
+/* the key points, under the description and above the download spot */
+.points { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; font-size: 17px; line-height: 1.45; color: var(--text); }
+.points li { position: relative; padding-left: 30px; }
+.points li::before { content: ""; position: absolute; left: 2px; top: .22em; width: 17px; height: 17px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23B8923F' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9.6l4 4 8-9.2'/%3E%3C/svg%3E") center / contain no-repeat; }
+/* the one place to get the app: the code on a small print, the name to search for, the badge */
+.get { display: flex; align-items: center; gap: 30px; margin-top: 34px; }
+.get .qr { display: block; width: 132px; padding: 9px; transform: rotate(-3.5deg); flex: none; }
+.get .qr::before { width: 74px; height: 22px; margin-left: -37px; top: -11px; }
+.search { font-size: 29px; line-height: 1.2; margin: 0 0 14px; }
+.search .zname { display: inline-block; width: auto; height: .98em; vertical-align: -.04em; margin: 0 .08em; }
 .print { background: #fffefb; padding: 16px 16px 54px; box-shadow: 0 26px 44px -20px rgba(60, 45, 10, .45); position: relative; margin: 0; }
 .print::before { content: ""; position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; background: rgba(216, 180, 103, .85); transform: rotate(-3deg); clip-path: polygon(3% 0, 97% 0, 100% 25%, 96% 50%, 100% 75%, 97% 100%, 3% 100%, 0 75%, 4% 50%, 0 25%); }
 .print img { width: 100%; }
 .print .cap { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 30px; }
-.hero .print { width: 300px; margin: 10px auto 0; transform: rotate(3.5deg); }
-.sec { font-size: 44px; text-align: center; margin: 84px 0 50px; }
-.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin: 0; padding: 0; list-style: none; }
+/* the clip on a dark panel, with a second download button under it */
+.stage { width: 330px; margin: 0 auto; padding: 30px; background: var(--ink); border-radius: 30px; box-shadow: 0 30px 50px -24px rgba(40, 30, 5, .55); display: grid; justify-items: center; gap: 22px; }
+.stage video { width: 100%; aspect-ratio: 9 / 16; border-radius: 18px; border: 1px solid #3a382f; background: #000; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; scroll-margin-top: 0; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 76px; margin: 96px 0 0; padding: 0; list-style: none; }
+.three li { position: relative; }
+/* a hand-drawn arrow from each step to the next */
+.three li:not(:last-child)::after { content: ""; position: absolute; right: -76px; top: 215px; width: 76px; height: 44px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 34' fill='none' stroke='%23785525' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 22Q29 9 53 21.5' stroke-dasharray='5 6.5'/%3E%3Cpath d='M47.2 12.1L54 22L42 22.9'/%3E%3C/svg%3E") center / contain no-repeat; }
+.three li:nth-child(2)::after { transform: scaleY(-1); top: 255px; }
 .three li:nth-child(1) .print { transform: rotate(-2.5deg); } .three li:nth-child(2) .print { transform: rotate(1.5deg); margin-top: 26px; } .three li:nth-child(3) .print { transform: rotate(-1deg); }
 .three h3 { font-family: "Caladea", Georgia, serif; font-weight: 400; font-size: 27px; line-height: 1.25; margin: 34px 0 8px; }
 .three p { margin: 0; color: var(--text); line-height: 1.6; font-size: 16px; }
-.watch { margin-top: 90px; background: var(--ink); color: var(--page); border-radius: 28px; padding: 46px 54px; display: grid; grid-template-columns: 1fr 230px; gap: 50px; align-items: center; }
-.watch h2 { font-size: 42px; margin: 0 0 10px; } .watch p { color: #cfc9b8; line-height: 1.6; margin: 0 0 20px; font-size: 17px; }
-.watch video { width: 100%; aspect-ratio: 9 / 16; border-radius: 20px; border: 1px solid #3a382f; background: #000; }
-.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin: 70px 0 0; }
-.facts dt { font-family: "Caladea", Georgia, serif; font-size: 23px; margin-bottom: 6px; } .facts dd { margin: 0; color: var(--soft); font-size: 15px; line-height: 1.5; }
-.end { margin-top: 80px; display: flex; justify-content: center; align-items: center; gap: 40px; }
-.end .print { width: 200px; transform: rotate(-3.5deg); padding: 12px; }
-.end h2 { font-size: 40px; margin: 0 0 14px; }
-.end h2 .zname { display: inline-block; width: auto; height: .98em; vertical-align: -.04em; margin: 0 .08em; }
 .foot { padding: 28px 0 40px; font-size: 13px; color: var(--soft); display: flex; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid var(--rule); margin-top: 72px; }
 .foot nav { display: flex; gap: 20px; } .foot a { min-height: 44px; display: inline-flex; align-items: center; }
 @media (max-width: 700px) {
   .topbar nav a.hide-s { display: none; }
-  .hero, .three, .watch { grid-template-columns: 1fr; }
+  .hero, .three { grid-template-columns: 1fr; }
+  .stage { width: min(320px, 100%); margin-top: 8px; }
   .hero .tag { font-size: 50px; } .hero .sub { font-size: 26px; }
-  .get { margin-bottom: 0; } .get .note, .get svg { display: none; }
-  .three { gap: 56px; } .three .print { width: 78%; margin-inline: auto; } .three li:nth-child(2) .print { margin-top: 0; }
-  .sec { font-size: 34px; margin-top: 64px; }
-  .watch { padding: 30px 24px; gap: 28px; margin-top: 70px; } .watch h2 { font-size: 34px; } .watch video { max-width: 240px; margin: auto; }
-  .facts { grid-template-columns: 1fr 1fr; }
-  .end { flex-direction: column; text-align: center; } .end h2 { font-size: 32px; } .end .badge img { margin: auto; }
+  .three { gap: 96px; margin-top: 64px; } .three .print { width: 78%; margin-inline: auto; } .three li:nth-child(2) .print { margin-top: 0; }
+  .three li:not(:last-child)::after, .three li:nth-child(2)::after { right: auto; left: 50%; top: auto; bottom: -60px; margin-left: -38px; transform: rotate(90deg) scale(.8); }
+  .get .qr { display: none; } .get { margin-top: 28px; } .search { font-size: 24px; }
   .foot { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
-@media print { .topbar nav, .get .note, .get svg, .watch video { display: none; } }
+@media print { .topbar nav { display: none; } }
